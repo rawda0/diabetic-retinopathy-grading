@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+streamlit
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+kagglehub
+tqdm
