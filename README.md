@@ -1,5 +1,7 @@
 ﻿# Diabetic Retinopathy Severity Grading
 
+**[Live Demo](https://rawda-retinopathy.streamlit.app)**
+
 Grades retinal fundus photographs into five stages of diabetic retinopathy, using a CNN built from scratch and VGG16 transfer learning, with a Streamlit app for trying the final model.
 
 > Course project (Neural Networks & Deep Learning). Not a medical device. Do not use it for diagnosis.
@@ -47,4 +49,5 @@ The first run downloads the VGG16 ImageNet weights.
 - The classes are very imbalanced (Severe is about 2% of the data).
 - There are no patient IDs, so images of one patient may appear in different splits.
 - All images come from one source; there is no external test set.
+
 
